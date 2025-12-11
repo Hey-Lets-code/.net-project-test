@@ -1,0 +1,6 @@
+@IdentityVerificationAPI_HostAddress = http://localhost:5030
+
+GET {{IdentityVerificationAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
